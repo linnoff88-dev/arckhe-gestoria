@@ -94,7 +94,7 @@ components:
 
 A metáfora vem do contrato visual já presente em `index.html`: verde profundo, branco frio, linhas claras e tabelas legíveis. A interface acompanha processos, pendências humanas e registros com densidade moderada, tipografia de sistema e contraste entre o quadro de processo e as superfícies claras.
 
-Este documento registra a implementação de `src/style.css` e `src/main.ts`; não constitui aprovação de uma identidade institucional. Gestoria é um nome provisório. A referência a INEMA aparece no laboratório e na proposta de formação, mas logotipo e identidade definitiva continuam em aberto conforme `PRODUCT.md`. A interface explicita simulação, dados fictícios e armazenamento local; os controles operam sobre esses registros e não representam uma IA conectada.
+Este documento registra a implementação de `src/style.css` e `src/main.ts`; não constitui aprovação de uma identidade institucional. Gestoria é um nome provisório. A referência a ARCKHÉ aparece no laboratório e na proposta de formação, mas logotipo e identidade definitiva continuam em aberto conforme `PRODUCT.md`. A interface explicita simulação, dados fictícios e armazenamento local; os controles operam sobre esses registros e não representam uma IA conectada.
 
 **Key Characteristics:**
 

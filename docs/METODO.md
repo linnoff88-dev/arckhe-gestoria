@@ -1,6 +1,6 @@
 # Gestoria — método de Gestão de IA
 
-Proposta INEMA: desenvolver a capacidade de uma empresa de operar processos com humanos e agentes de IA, com responsabilidade, evidências e melhoria contínua. A unidade de gestão é **um processo com resultado mensurável**.
+Proposta ARCKHÉ: desenvolver a capacidade de uma empresa de operar processos com humanos e agentes de IA, com responsabilidade, evidências e melhoria contínua. A unidade de gestão é **um processo com resultado mensurável**.
 
 ## O que está sendo construído
 

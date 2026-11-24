@@ -1,6 +1,6 @@
 # Gestão de IA — da tarefa à operação empresarial
 
-## Proposta da formação INEMA
+## Proposta da formação ARCKHÉ
 
 Formar gestores capazes de transformar **um processo real** em uma operação híbrida de humanos e agentes, com cargos, contexto, ferramentas, limites, supervisão, avaliações, custo e melhoria contínua.
 
@@ -191,7 +191,7 @@ O aluno apresenta um processo real, ou uma simulação explicitamente identifica
 | Templates de processo, cargo, Skill, avaliação e LOOP-R | Entregas do aluno | Disponíveis em TEMPLATES.md |
 | Ferramenta local | Laboratório de gestão | MVP funcional com simulação |
 | Aulas completas e roteiros de vídeo | Ensino | Próxima etapa editorial |
-| Apostila e páginas HTML INEMA | Leitura | Próxima etapa editorial |
+| Apostila e páginas HTML ARCKHÉ | Leitura | Próxima etapa editorial |
 | Base de 100 casos revisados | Avaliação final | A produzir e revisar; não substituir por repetições de exemplos |
 | Conectores e runtime | Piloto empresarial real | Roadmap técnico |
 

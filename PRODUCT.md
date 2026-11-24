@@ -9,7 +9,7 @@ web
 Hipótese de implementação enquanto a pergunta opcional de escopo não recebe resposta: TypeScript, Vite, HTML e CSS, sem backend. Escolha técnica reversível para um laboratório local simples.
 
 ## Users
-Gestores, donos de empresas e profissionais de operações que precisam organizar o trabalho de humanos e agentes de IA. O curso é vinculado ao INEMA.
+Gestores, donos de empresas e profissionais de operações que precisam organizar o trabalho de humanos e agentes de IA. O curso é vinculado ao ARCKHÉ.
 
 ## Product Purpose
 Transformar um processo empresarial com resultado mensurável em uma operação híbrida com cargos, ferramentas, autonomia, supervisão, avaliações e melhoria contínua.

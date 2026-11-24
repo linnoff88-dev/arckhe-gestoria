@@ -2,9 +2,9 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-Método, plan de formación INEMA y laboratorio web de Gestión de IA. La unidad de trabajo es **un proceso empresarial con un resultado medible**.
+Método, plan de formación ARCKHÉ y laboratorio web de Gestión de IA. La unidad de trabajo es **un proceso empresarial con un resultado medible**.
 
-**[Abrir herramienta](https://inematds.github.io/gestoria/)** · **[Guía de uso](https://inematds.github.io/gestoria/guia/es/)** · **[Plan del curso](https://inematds.github.io/curso-gestao-ia/)**
+**[Abrir herramienta](https://linnoff88-dev.github.io/ · **[Guía de uso](https://linnoff88-dev.github.io/ · **[Plan del curso](https://linnoff88-dev.github.io/
 
 🎬 Video: https://www.youtube.com/watch?v=EtBGK2Hgz9E
 

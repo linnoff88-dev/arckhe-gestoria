@@ -1,10 +1,10 @@
-﻿# Gestoria
+# Gestoria
 
 **ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
-MÃ©todo, plano de formaÃ§Ã£o INEMA e laboratÃ³rio web de GestÃ£o de IA. A unidade de trabalho Ã© **um processo empresarial com resultado mensurÃ¡vel**.
+MÃ©todo, plano de formaÃ§Ã£o ARCKHÉ e laboratÃ³rio web de GestÃ£o de IA. A unidade de trabalho Ã© **um processo empresarial com resultado mensurÃ¡vel**.
 
-**[Abrir ferramenta](https://inematds.github.io/gestoria/)** Â· **[Guia de uso](https://inematds.github.io/gestoria/guia/)** Â· **[Plano do curso](https://inematds.github.io/curso-gestao-ia/)**
+**[Abrir ferramenta](https://linnoff88-dev.github.io/ Â· **[Guia de uso](https://linnoff88-dev.github.io/ Â· **[Plano do curso](https://linnoff88-dev.github.io/
 
 ðŸŽ¬ VÃ­deo: https://www.youtube.com/watch?v=EtBGK2Hgz9E
 
@@ -82,4 +82,4 @@ tests/              testes de domÃ­nio e navegador
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto adaptado da comunidade ARCKHÉ TDS - Marca Arckhe

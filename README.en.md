@@ -2,9 +2,9 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-INEMA method, training plan, and web lab for AI Management. The unit of work is **a business process with a measurable outcome**.
+ARCKHÉ method, training plan, and web lab for AI Management. The unit of work is **a business process with a measurable outcome**.
 
-**[Open tool](https://inematds.github.io/gestoria/)** · **[User guide](https://inematds.github.io/gestoria/guia/en/)** · **[Course plan](https://inematds.github.io/curso-gestao-ia/)**
+**[Open tool](https://linnoff88-dev.github.io/ · **[User guide](https://linnoff88-dev.github.io/ · **[Course plan](https://linnoff88-dev.github.io/
 
 🎬 Video: https://www.youtube.com/watch?v=EtBGK2Hgz9E
 
