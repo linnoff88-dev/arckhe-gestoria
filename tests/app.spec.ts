@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test('fluxo completo: processo, cargo, simulação, revisão, avaliação e persistência', async ({ page }) => {
+test('fluxo completo: processo, cargo, simulaçêo, revisêo, avaliaçêo e persistência', async ({ page }) => {
   const errors: string[] = []; page.on('pageerror', e => errors.push(e.message));
   await page.goto('/#processes');
   await page.getByRole('button', { name: 'Novo processo', exact: true }).click();
@@ -15,37 +15,37 @@ test('fluxo completo: processo, cargo, simulação, revisão, avaliação e pers
   await page.getByLabel('Nome do agente').fill('Triador de suporte');
   await page.getByRole('dialog').getByRole('combobox', { name: 'Processo', exact: true }).selectOption({ label: 'Triagem de chamados' });
   await page.getByLabel('Responsável humano', { exact: true }).fill('Ana');
-  await page.getByLabel('Missão', { exact: true }).fill('Preparar a triagem.');
+  await page.getByLabel('Missêo', { exact: true }).fill('Preparar a triagem.');
   await page.getByLabel('Recebe', { exact: true }).fill('Chamado anonimizado');
   await page.getByLabel('Entrega', { exact: true }).fill('Categoria e evidências');
   await page.getByLabel('Pode fazer', { exact: true }).fill('Analisar chamados');
-  await page.getByLabel('Não pode fazer', { exact: true }).fill('Enviar respostas');
+  await page.getByLabel('Nêo pode fazer', { exact: true }).fill('Enviar respostas');
   await page.getByRole('button', { name: 'Salvar cargo' }).click();
   await expect(page.getByText('Triador de suporte', { exact: true })).toBeVisible();
   await page.getByLabel('Buscar agente ou responsável').fill('triador');
   await expect(page.getByRole('row')).toHaveCount(2);
-  await page.getByRole('link', { name: 'Visão geral' }).click();
+  await page.getByRole('link', { name: 'Visêo geral' }).click();
   await page.getByLabel('Processo', { exact: true }).selectOption({ label: 'Triagem de chamados' });
-  await page.getByRole('button', { name: 'Simular execução' }).click();
+  await page.getByRole('button', { name: 'Simular execuçêo' }).click();
   await page.getByRole('button', { name: 'Criar caso simulado' }).click();
   await page.getByRole('button', { name: 'Revisar caso' }).click();
-  await page.getByLabel('Justificativa da decisão').fill('Classificação confere com o procedimento.');
-  await page.getByRole('button', { name: 'Registrar decisão' }).click();
-  await expect(page.getByText('0 de 1 sem intervenção')).toBeVisible();
+  await page.getByLabel('Justificativa da decisêo').fill('Classificaçêo confere com o procedimento.');
+  await page.getByRole('button', { name: 'Registrar decisêo' }).click();
+  await expect(page.getByText('0 de 1 sem intervençêo')).toBeVisible();
   await page.getByRole('link', { name: 'Avaliações', exact: true }).click();
-  await page.getByRole('button', { name: 'Registrar avaliação' }).click();
+  await page.getByRole('button', { name: 'Registrar avaliaçêo' }).click();
   await page.getByLabel('Nome do caso').fill('Chamado técnico');
   await page.getByLabel('Resultado esperado (gabarito)').fill('Suporte técnico');
   await page.getByLabel('Resultado produzido (observado)').fill('Suporte técnico');
   await page.getByLabel('Avaliador responsável').fill('Ana');
-  await page.getByRole('button', { name: 'Salvar avaliação' }).click();
+  await page.getByRole('button', { name: 'Salvar avaliaçêo' }).click();
   await expect(page.getByText('Chamado técnico', { exact: true })).toBeVisible();
   await page.reload();
   await expect(page.getByText('Chamado técnico', { exact: true })).toBeVisible();
   expect(errors).toEqual([]);
 });
 
-test('LOOP-R exige evidência; importação rejeita inválidos e trata HTML como texto', async ({ page }) => {
+test('LOOP-R exige evidência; importaçêo rejeita inválidos e trata HTML como texto', async ({ page }) => {
   await page.goto('/#improvements');
   await page.getByRole('button', { name: 'Abrir experimento' }).click();
   await page.getByLabel('Etapa (avanço de uma etapa por vez)').selectOption('testing');
@@ -54,7 +54,7 @@ test('LOOP-R exige evidência; importação rejeita inválidos e trata HTML como
   await page.getByLabel('Etapa (avanço de uma etapa por vez)').selectOption('validated');
   await page.getByRole('button', { name: 'Salvar experimento' }).click();
   await expect(page.getByRole('alert')).toContainText('Registre as evidências');
-  await page.getByLabel('Evidência: versões comparadas, resultados, decisão e reversão').fill('Versões 1 e 2 avaliadas. Revisão humana aprovou teste controlado com reversão para v1.');
+  await page.getByLabel('Evidência: versões comparadas, resultados, decisêo e reversêo').fill('Versões 1 e 2 avaliadas. Revisêo humana aprovou teste controlado com reversêo para v1.');
   await page.getByRole('button', { name: 'Salvar experimento' }).click();
   await page.getByRole('link', { name: 'Dados do laboratório' }).click();
   await page.locator('#import-file').setInputFiles({ name: 'bad.json', mimeType: 'application/json', buffer: Buffer.from('{"schemaVersion":4}') });
@@ -68,12 +68,12 @@ test('LOOP-R exige evidência; importação rejeita inválidos e trata HTML como
   await expect(page.locator('main img')).toHaveCount(0);
 });
 
-test('desktop e mobile: navegação, documentos e ausência de overflow', async ({ page }) => {
+test('desktop e mobile: navegaçêo, documentos e ausência de overflow', async ({ page }) => {
   const errors: string[] = []; page.on('pageerror', e => errors.push(e.message));
   for (const viewport of [{ width: 1440, height: 1080 }, { width: 390, height: 844 }]) {
     await page.setViewportSize(viewport);
     await page.goto('/#overview');
-    await expect(page.getByRole('heading', { name: 'Sua operação, sob gestão.' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Sua operaçêo, sob gestêo.' })).toBeVisible();
     await page.evaluate(() => scrollTo(0, 0));
     await page.screenshot({ path: `artifacts/${viewport.width === 390 ? 'mobile' : 'desktop'}.png`, fullPage: true });
     for (const hash of ['processes', 'agents', 'decisions', 'evaluations', 'improvements', 'library', 'settings']) {
@@ -88,12 +88,12 @@ test('desktop e mobile: navegação, documentos e ausência de overflow', async 
   expect(errors).toEqual([]);
 });
 
-test('dados inválidos não são sobrescritos na inicialização', async ({ page }) => {
+test('dados inválidos nêo sêo sobrescritos na inicializaçêo', async ({ page }) => {
   await page.goto('/');
   await page.evaluate(() => localStorage.setItem('gestoria.workspace.v1', 'corrupted'));
   await page.reload();
   await expect(page.getByRole('alert')).toContainText('leitura');
-  await page.getByRole('button', { name: 'Simular execução' }).click();
+  await page.getByRole('button', { name: 'Simular execuçêo' }).click();
   await page.getByRole('button', { name: 'Criar caso simulado' }).click();
   await expect(page.locator('.form-error')).toContainText('armazenamento');
   expect(await page.evaluate(() => localStorage.getItem('gestoria.workspace.v1'))).toBe('corrupted');

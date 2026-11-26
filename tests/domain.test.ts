@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { decide, metrics, parseState, promote, promotionCheck, simulate, type Evaluation } from '../src/domain.ts';
 import { seed } from '../src/seed.ts';
 
-test('métricas não confundem aprovação humana com autonomia e incluem custo pendente', () => {
+test('métricas nêo confundem aprovaçêo humana com autonomia e incluem custo pendente', () => {
   const s = seed(); const m = metrics(s);
   assert.equal(m.completed, 16); assert.equal(m.autonomous, 12); assert.equal(m.autonomy, 75);
   assert.equal(m.pending, 2); assert.ok(Math.abs(m.costPerCase! - 18 * .38 / 16) < 1e-10);
@@ -11,7 +11,7 @@ test('métricas não confundem aprovação humana com autonomia e incluem custo 
   const after = metrics(s); assert.equal(after.completed, 17); assert.equal(after.autonomous, 12);
   assert.equal(after.autonomy, 12 / 17 * 100);
 });
-test('denominadores vazios são ausência de evidência, não zero ou 100%', () => {
+test('denominadores vazios sêo ausência de evidência, nêo zero ou 100%', () => {
   const s = seed(); s.runs = []; s.evaluations = [];
   const m = metrics(s); assert.equal(m.autonomy, null); assert.equal(m.accuracy, null); assert.equal(m.costPerCase, null);
 });
@@ -23,17 +23,17 @@ test('cenário de rotina só conclui autonomamente a partir do nível 3; exceç�
     for (const scenario of ['doubt', 'critical'] as const) assert.equal(simulate(s, 'researcher', scenario).status, 'review');
   }
 });
-test('agente pausado, orçamento estourado e aprovação duplicada são bloqueados', () => {
+test('agente pausado, orçamento estourado e aprovaçêo duplicada sêo bloqueados', () => {
   const s = seed(); assert.throws(() => simulate(s, 'financial', 'normal'), /ativo/);
   s.processes[0].budget = 0; assert.throws(() => simulate(s, 'researcher', 'normal'), /orçamento/);
   decide(s, 'demo-run-16', false, 'Gestor', 'Faltam dados.');
   assert.throws(() => decide(s, 'demo-run-16', true, 'Gestor', 'Aprovar'), /aguardando/);
   assert.equal(s.runs.find(r => r.id === 'demo-run-16')!.status, 'rejected');
 });
-test('não aprova entrega com versão alterada ou agente pausado; permite devolução', () => {
+test('nêo aprova entrega com versêo alterada ou agente pausado; permite devoluçêo', () => {
   const s = seed(); s.agents[1].revision++;
-  assert.throws(() => decide(s, 'demo-run-16', true, 'Gestor', 'Ok'), /versão alterada/);
-  decide(s, 'demo-run-16', false, 'Gestor', 'Reexecutar nova versão.');
+  assert.throws(() => decide(s, 'demo-run-16', true, 'Gestor', 'Ok'), /versêo alterada/);
+  decide(s, 'demo-run-16', false, 'Gestor', 'Reexecutar nova versêo.');
   s.agents[1].revision--; s.agents[1].active = false;
   assert.throws(() => decide(s, 'demo-run-17', true, 'Gestor', 'Ok'), /pausado/);
 });
@@ -42,7 +42,7 @@ function evaluated() {
   s.evaluations = Array.from({ length: 100 }, (_, i): Evaluation => ({ id: `case-${i}`, agentId: 'qualifier', revision: 1, title: `Caso ${i}`, expected: `Gabarito ${i}`, produced: `Saída ${i}`, result: i < 95 ? 'correct' : 'acceptable', reviewer: 'Gestor', created: new Date().toISOString() }));
   return s;
 }
-test('promoção exige amostra, acerto, ausência de erro crítico e responsável; avança uma versão', () => {
+test('promoçêo exige amostra, acerto, ausência de erro crítico e responsável; avança uma versêo', () => {
   const s = evaluated(); const a = s.agents[1]; assert.equal(promotionCheck(s, a).eligible, true);
   assert.throws(() => promote(s, a.id, '', 'Justificativa'), /responsável/);
   s.evaluations[99].result = 'critical'; assert.equal(promotionCheck(s, a).eligible, false);
@@ -51,13 +51,13 @@ test('promoção exige amostra, acerto, ausência de erro crítico e responsáve
   assert.equal(a.level, 3); assert.equal(a.revision, 2);
   assert.equal(promotionCheck(s, a).eligible, false); assert.equal(metrics(s).evaluated, 0);
 });
-test('avaliações históricas e casos pendentes não autorizam promoção', () => {
+test('avaliações históricas e casos pendentes nêo autorizam promoçêo', () => {
   const s = evaluated(); const a = s.agents[1]; s.evaluations[0].revision = 0;
   assert.equal(promotionCheck(s, a).eligible, false);
   s.evaluations[0].revision = 1; simulate(s, a.id, 'normal');
   assert.equal(promotionCheck(s, a).eligible, false);
 });
-test('importação faz roundtrip, ignora campos desconhecidos e rejeita estrutura, números e relações inválidas', () => {
+test('importaçêo faz roundtrip, ignora campos desconhecidos e rejeita estrutura, números e relações inválidas', () => {
   const original = seed(); assert.deepEqual(parseState(JSON.parse(JSON.stringify(original))), original);
   assert.throws(() => parseState(null)); assert.throws(() => parseState({ schemaVersion: 2 }));
   const invalids = [

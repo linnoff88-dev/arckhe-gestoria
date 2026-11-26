@@ -1,12 +1,12 @@
 # Gestoria
 
-**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
+**�Y?��Y?� [Português](README.md) · �Y?��Y?� [English](README.en.md) · �Y?��Y?� [Español](README.es.md)**
 
-MÃ©todo, plano de formaÃ§Ã£o ARCKHÉ e laboratÃ³rio web de GestÃ£o de IA. A unidade de trabalho Ã© **um processo empresarial com resultado mensurÃ¡vel**.
+Método, plano de formaçêo ARCKH� e laboratório web de Gestêo de IA. A unidade de trabalho é **um processo empresarial com resultado mensurável**.
 
-**[Abrir ferramenta](https://linnoff88-dev.github.io/ Â· **[Guia de uso](https://linnoff88-dev.github.io/ Â· **[Plano do curso](https://linnoff88-dev.github.io/
+**[Abrir ferramenta](https://linnoff88-dev.github.io/ · **[Guia de uso](https://linnoff88-dev.github.io/ · **[Plano do curso](https://linnoff88-dev.github.io/
 
-ðŸŽ¬ VÃ­deo: https://www.youtube.com/watch?v=EtBGK2Hgz9E
+�YZ� Vídeo: https://www.youtube.com/watch?v=EtBGK2Hgz9E
 
 ## Abrir a ferramenta
 
@@ -17,48 +17,48 @@ npm install
 npm run dev
 ```
 
-Abra o endereÃ§o informado pelo Vite (normalmente `http://localhost:5173`). Para gerar os arquivos estÃ¡ticos:
+Abra o endereço informado pelo Vite (normalmente `http://localhost:5173`). Para gerar os arquivos estáticos:
 
 ```bash
 npm run build
 npm run preview
 ```
 
-O diretÃ³rio `dist/` Ã© a saÃ­da de produÃ§Ã£o. `npm run build` gera a versÃ£o para a raiz de um domÃ­nio. `npm run build:pages` configura a base `/gestoria/` e inclui guia e capa. O workflow `.github/workflows/pages.yml` publica esse pacote no GitHub Pages a cada push em `main`.
+O diretório `dist/` é a saída de produçêo. `npm run build` gera a versêo para a raiz de um domínio. `npm run build:pages` configura a base `/gestoria/` e inclui guia e capa. O workflow `.github/workflows/pages.yml` publica esse pacote no GitHub Pages a cada push em `main`.
 
 ## Documentos
 
-- [Plano do curso](docs/PLANO-CURSO.md): 10 mÃ³dulos, 60 horas propostas, aulas, laboratÃ³rios, entregas e projeto final.
-- [MÃ©todo](docs/METODO.md): contratos, cargos digitais, autonomia, mÃ©tricas e LOOP-R.
-- [Plano do produto](docs/PLANO-PRODUTO.md): escopo, arquitetura, dados, fases e critÃ©rios de evoluÃ§Ã£o.
-- [Templates](docs/TEMPLATES.md): modelos para aplicar o mÃ©todo a uma operaÃ§Ã£o.
+- [Plano do curso](docs/PLANO-CURSO.md): 10 módulos, 60 horas propostas, aulas, laboratórios, entregas e projeto final.
+- [Método](docs/METODO.md): contratos, cargos digitais, autonomia, métricas e LOOP-R.
+- [Plano do produto](docs/PLANO-PRODUTO.md): escopo, arquitetura, dados, fases e critérios de evoluçêo.
+- [Templates](docs/TEMPLATES.md): modelos para aplicar o método a uma operaçêo.
 
-Os quatro documentos tambÃ©m podem ser baixados na tela **MÃ©todo e curso**.
+Os quatro documentos também podem ser baixados na tela **Método e curso**.
 
 ## Roteiro de uso
 
-1. Abra **Processos** e examine o exemplo de qualificaÃ§Ã£o comercial ou crie um processo.
-2. Em **ForÃ§a de trabalho**, crie um cargo, indique seu responsÃ¡vel, escopo e autonomia inicial.
-3. Na **VisÃ£o geral**, selecione o processo e simule um caso normal, duvidoso ou fora da polÃ­tica.
-4. Abra **DecisÃµes humanas**, revise a saÃ­da e registre aprovaÃ§Ã£o ou devoluÃ§Ã£o com justificativa.
-5. Em **AvaliaÃ§Ãµes**, registre casos distintos com esperado, produzido e classificaÃ§Ã£o humana.
-6. Abra a ficha do agente para consultar os critÃ©rios de promoÃ§Ã£o. A aprovaÃ§Ã£o promove um nÃ­vel e cria nova versÃ£o; avaliaÃ§Ãµes histÃ³ricas continuam visÃ­veis.
-7. Em **Melhoria contÃ­nua**, registre uma hipÃ³tese e avance o experimento com evidÃªncias.
-8. Em **Dados do laboratÃ³rio**, exporte seu trabalho em JSON. ImportaÃ§Ã£o e restauraÃ§Ã£o substituem o espaÃ§o atual apÃ³s confirmaÃ§Ã£o.
+1. Abra **Processos** e examine o exemplo de qualificaçêo comercial ou crie um processo.
+2. Em **Força de trabalho**, crie um cargo, indique seu responsável, escopo e autonomia inicial.
+3. Na **Visêo geral**, selecione o processo e simule um caso normal, duvidoso ou fora da política.
+4. Abra **Decisões humanas**, revise a saída e registre aprovaçêo ou devoluçêo com justificativa.
+5. Em **Avaliações**, registre casos distintos com esperado, produzido e classificaçêo humana.
+6. Abra a ficha do agente para consultar os critérios de promoçêo. A aprovaçêo promove um nível e cria nova versêo; avaliações históricas continuam visíveis.
+7. Em **Melhoria contínua**, registre uma hipótese e avance o experimento com evidências.
+8. Em **Dados do laboratório**, exporte seu trabalho em JSON. Importaçêo e restauraçêo substituem o espaço atual após confirmaçêo.
 
-## Limites desta versÃ£o
+## Limites desta versêo
 
-Ã‰ um **MVP local de gestÃ£o com simulador didÃ¡tico**, sem backend e sem chamada a modelos. NÃ£o conecta CRM, ERP, e-mail ou MCP. Ferramentas, modelo, Skills e conhecimento na ficha sÃ£o descriÃ§Ãµes planejadas, nÃ£o integraÃ§Ãµes ativas.
+�? um **MVP local de gestêo com simulador didático**, sem backend e sem chamada a modelos. Nêo conecta CRM, ERP, e-mail ou MCP. Ferramentas, modelo, Skills e conhecimento na ficha sêo descrições planejadas, nêo integrações ativas.
 
-Os exemplos iniciais sÃ£o fictÃ­cios. Cada nova simulaÃ§Ã£o usa R$ 0,38 e 42 segundos como valores didÃ¡ticos, sem cobranÃ§a. Indicadores sÃ£o calculados sobre o acumulado do laboratÃ³rio: autonomia usa apenas casos concluÃ­dos; custo inclui tentativas pendentes/devolvidas; avaliaÃ§Ãµes usam somente versÃµes atuais. O indicador de acerto nÃ£o equivale a validaÃ§Ã£o em produÃ§Ã£o.
+Os exemplos iniciais sêo fictícios. Cada nova simulaçêo usa R$ 0,38 e 42 segundos como valores didáticos, sem cobrança. Indicadores sêo calculados sobre o acumulado do laboratório: autonomia usa apenas casos concluídos; custo inclui tentativas pendentes/devolvidas; avaliações usam somente versões atuais. O indicador de acerto nêo equivale a validaçêo em produçêo.
 
-Dados ficam no `localStorage` deste navegador e origem (`gestoria.workspace.v1`). NÃ£o hÃ¡ identidade autenticada, isolamento por empresa, backup automÃ¡tico, autorizaÃ§Ã£o real ou auditoria imutÃ¡vel. O histÃ³rico local conserva atÃ© 300 eventos. NÃ£o inserir segredos ou informaÃ§Ãµes sensÃ­veis. ExportaÃ§Ãµes sÃ£o editÃ¡veis; regras de produÃ§Ã£o precisam ser aplicadas no servidor.
+Dados ficam no `localStorage` deste navegador e origem (`gestoria.workspace.v1`). Nêo há identidade autenticada, isolamento por empresa, backup automático, autorizaçêo real ou auditoria imutável. O histórico local conserva até 300 eventos. Nêo inserir segredos ou informações sensíveis. Exportações sêo editáveis; regras de produçêo precisam ser aplicadas no servidor.
 
-Uma importaÃ§Ã£o Ã© validada quanto a versÃ£o, tipos, limites, IDs e relaÃ§Ãµes; campos desconhecidos sÃ£o descartados. Arquivos tÃªm limite de 5 MB. Dados locais invÃ¡lidos sÃ£o preservados e bloqueiam gravaÃ§Ãµes atÃ© recuperaÃ§Ã£o/importaÃ§Ã£o/restauraÃ§Ã£o. Se outra aba alterar os dados, formulÃ¡rios abertos sÃ£o fechados para evitar sobrescrita.
+Uma importaçêo é validada quanto a versêo, tipos, limites, IDs e relações; campos desconhecidos sêo descartados. Arquivos têm limite de 5 MB. Dados locais inválidos sêo preservados e bloqueiam gravações até recuperaçêo/importaçêo/restauraçêo. Se outra aba alterar os dados, formulários abertos sêo fechados para evitar sobrescrita.
 
-O curso estÃ¡ planejado; aulas completas, vÃ­deos, pÃ¡ginas de apostila e dataset revisado de 100 casos ainda nÃ£o foram produzidos. O roadmap descreve a passagem deste laboratÃ³rio para uma operaÃ§Ã£o real.
+O curso está planejado; aulas completas, vídeos, páginas de apostila e dataset revisado de 100 casos ainda nêo foram produzidos. O roadmap descreve a passagem deste laboratório para uma operaçêo real.
 
-## VerificaÃ§Ã£o
+## Verificaçêo
 
 ```bash
 npm test
@@ -67,19 +67,19 @@ npm run test:e2e
 npm run build
 ```
 
-Testes de domÃ­nio verificam mÃ©tricas, orÃ§amento, autonomia, revisÃ£o, promoÃ§Ã£o e importaÃ§Ã£o. Testes de navegador cobrem o fluxo de cadastro atÃ© avaliaÃ§Ã£o, persistÃªncia, LOOP-R, importaÃ§Ã£o, conteÃºdo HTML tratado como texto, recuperaÃ§Ã£o de dados invÃ¡lidos, downloads e layouts desktop/mobile. Capturas sÃ£o gravadas em `artifacts/`.
+Testes de domínio verificam métricas, orçamento, autonomia, revisêo, promoçêo e importaçêo. Testes de navegador cobrem o fluxo de cadastro até avaliaçêo, persistência, LOOP-R, importaçêo, conteúdo HTML tratado como texto, recuperaçêo de dados inválidos, downloads e layouts desktop/mobile. Capturas sêo gravadas em `artifacts/`.
 
 ## Estrutura
 
 ```text
-docs/               mÃ©todo, plano do curso, plano do produto e templates
-src/domain.ts       regras de gestÃ£o e validaÃ§Ã£o das cÃ³pias
-src/seed.ts         exemplos fictÃ­cios iniciais
-src/main.ts         telas, formulÃ¡rios e persistÃªncia local
+docs/               método, plano do curso, plano do produto e templates
+src/domain.ts       regras de gestêo e validaçêo das cópias
+src/seed.ts         exemplos fictícios iniciais
+src/main.ts         telas, formulários e persistência local
 src/style.css       interface responsiva
-tests/              testes de domÃ­nio e navegador
+tests/              testes de domínio e navegador
 ```
 
 ---
 
-Projeto adaptado da comunidade ARCKHÉ TDS - Marca Arckhe
+Projeto adaptado da comunidade ARCKH� TDS - ARCKHÉe

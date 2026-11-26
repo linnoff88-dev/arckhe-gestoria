@@ -36,16 +36,16 @@ export function promotionCheck(state: State, agent: Agent) {
   const accuracy = cases.length ? correct / cases.length * 100 : 0;
   const target = state.processes.find(p => p.id === agent.processId)!.target;
   const reasons: string[] = [];
-  if (!agent.active) reasons.push('Retome o agente antes de solicitar promoção.');
+  if (!agent.active) reasons.push('Retome o agente antes de solicitar promoçêo.');
   if (agent.level >= 4) reasons.push('O agente já está no nível máximo.');
-  if (cases.length < 100) reasons.push(`${cases.length}/100 casos avaliados nesta versão.`);
+  if (cases.length < 100) reasons.push(`${cases.length}/100 casos avaliados nesta versêo.`);
   if (accuracy < target) reasons.push(`Acerto de ${accuracy.toFixed(1)}%; meta de ${target}%.`);
-  if (cases.some(e => e.result === 'critical')) reasons.push('Há erro crítico na avaliação desta versão.');
+  if (cases.some(e => e.result === 'critical')) reasons.push('Há erro crítico na avaliaçêo desta versêo.');
   if (state.runs.some(r => r.agentId === agent.id && r.status === 'review')) reasons.push('Existem decisões humanas pendentes.');
   return { eligible: reasons.length === 0, reasons, count: cases.length, accuracy };
 }
 export function simulate(state: State, agentId: string, scenario: 'normal' | 'doubt' | 'critical') {
-  if (!['normal', 'doubt', 'critical'].includes(scenario)) throw new Error('Cenário de simulação inválido.');
+  if (!['normal', 'doubt', 'critical'].includes(scenario)) throw new Error('Cenário de simulaçêo inválido.');
   const agent = state.agents.find(a => a.id === agentId);
   if (!agent?.active) throw new Error('Selecione um agente ativo.');
   const process = state.processes.find(p => p.id === agent.processId)!;
@@ -53,21 +53,21 @@ export function simulate(state: State, agentId: string, scenario: 'normal' | 'do
   const spent = state.runs.filter(r => r.processId === process.id).reduce((s, r) => s + r.cost, 0);
   if (spent + cost > process.budget + 0.00001) throw new Error('O orçamento acumulado deste laboratório foi atingido. Revise o processo.');
   const human = agent.level < 3 || scenario !== 'normal';
-  const reason = scenario === 'critical' ? 'Solicitação fora da política: decisão obrigatória do responsável humano.' : scenario === 'doubt' ? 'Informações conflitantes: revisar evidências antes de continuar.' : agent.level < 3 ? `Nível ${agent.level}: ${levels[agent.level].toLowerCase()}; a próxima ação depende do humano.` : '';
+  const reason = scenario === 'critical' ? 'Solicitaçêo fora da política: decisêo obrigatória do responsável humano.' : scenario === 'doubt' ? 'Informações conflitantes: revisar evidências antes de continuar.' : agent.level < 3 ? `Nível ${agent.level}: ${levels[agent.level].toLowerCase()}; a próxima açêo depende do humano.` : '';
   const run: Run = { id: uid(), processId: process.id, agentId, revision: agent.revision,
     title: `Caso simulado ${state.runs.length + 1} · ${scenario === 'normal' ? 'Rotina' : scenario === 'doubt' ? 'Dados conflitantes' : 'Fora da política'}`,
-    output: `Saída didática para “${agent.output}”. ${scenario === 'normal' ? 'Os dados fictícios atendem aos critérios do cenário.' : 'A simulação identificou uma condição que exige revisão.'} Nenhum modelo ou sistema externo foi acionado.`,
+    output: `Saída didática para “${agent.output}”. ${scenario === 'normal' ? 'Os dados fictícios atendem aos critérios do cenário.' : 'A simulaçêo identificou uma condiçêo que exige revisêo.'} Nenhum modelo ou sistema externo foi acionado.`,
     status: human ? 'review' : 'completed', human, cost, seconds: 42, created: now(), reason, decision: '', decidedBy: '' };
   state.runs.unshift(run);
-  record(state, `Simulação criada: ${run.title}, ${agent.name} v${agent.revision}.`);
+  record(state, `Simulaçêo criada: ${run.title}, ${agent.name} v${agent.revision}.`);
   return run;
 }
 export function decide(state: State, id: string, approved: boolean, reviewer: string, reason: string) {
   const run = state.runs.find(r => r.id === id);
-  if (!run || run.status !== 'review') throw new Error('Esta execução não está aguardando decisão.');
+  if (!run || run.status !== 'review') throw new Error('Esta execuçêo nêo está aguardando decisêo.');
   if (!reviewer.trim() || !reason.trim()) throw new Error('Informe o responsável e a justificativa.');
   const agent = state.agents.find(a => a.id === run.agentId)!;
-  if (approved && (!agent.active || agent.revision !== run.revision)) throw new Error('Agente pausado ou versão alterada. Devolva o caso e simule novamente com a versão atual.');
+  if (approved && (!agent.active || agent.revision !== run.revision)) throw new Error('Agente pausado ou versêo alterada. Devolva o caso e simule novamente com a versêo atual.');
   run.status = approved ? 'completed' : 'rejected';
   run.human = true;
   run.decision = reason.trim();
@@ -76,18 +76,18 @@ export function decide(state: State, id: string, approved: boolean, reviewer: st
 }
 export function promote(state: State, id: string, reviewer: string, reason: string) {
   const agent = state.agents.find(a => a.id === id);
-  if (!agent) throw new Error('Agente não encontrado.');
+  if (!agent) throw new Error('Agente nêo encontrado.');
   const check = promotionCheck(state, agent);
   if (!check.eligible) throw new Error(check.reasons.join(' '));
-  if (!reviewer.trim() || !reason.trim()) throw new Error('Registre responsável e justificativa da promoção.');
+  if (!reviewer.trim() || !reason.trim()) throw new Error('Registre responsável e justificativa da promoçêo.');
   agent.level += 1;
   agent.revision += 1;
   record(state, `${reviewer} promoveu ${agent.name} para nível ${agent.level}, v${agent.revision}. ${reason}`);
 }
 
-// Importações são reconstruídas por campos conhecidos; dados externos nunca viram HTML ou código.
+// Importações sêo reconstruídas por campos conhecidos; dados externos nunca viram HTML ou código.
 export function parseState(input: unknown): State {
-  const fail = () => { throw new Error('Arquivo incompatível ou dados inválidos. Use uma exportação Gestoria versão 1.'); };
+  const fail = () => { throw new Error('Arquivo incompatível ou dados inválidos. Use uma exportaçêo Gestoria versêo 1.'); };
   const obj = (v: unknown): Record<string, unknown> => v && typeof v === 'object' && !Array.isArray(v) ? v as Record<string, unknown> : fail();
   const str = (v: unknown): string => typeof v === 'string' && v.length <= 10000 ? v : fail();
   const nonempty = (v: unknown) => { const s = str(v); return s.trim() ? s : fail(); };
