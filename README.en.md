@@ -4,7 +4,7 @@
 
 ARCKHÉ method, training plan, and web lab for AI Management. The unit of work is **a business process with a measurable outcome**.
 
-**[Open tool](https://linnoff88-dev.github.io/ · **[User guide](https://linnoff88-dev.github.io/ · **[Course plan](https://linnoff88-dev.github.io/
+**[Open tool](https://linnoff88-dev.github.io/arckhe-gestoria/ · **[User guide](https://linnoff88-dev.github.io/arckhe-gestoria/ · **[Course plan](https://linnoff88-dev.github.io/arckhe-gestoria/
 
 🎬 Video: https://www.youtube.com/watch?v=EtBGK2Hgz9E
 
@@ -24,7 +24,7 @@ npm run build
 npm run preview
 ```
 
-The `dist/` directory contains the production output. `npm run build` generates the version for a domain root. `npm run build:pages` configures the `/gestoria/` base path and includes the guide and cover. The `.github/workflows/pages.yml` workflow publishes this package to GitHub Pages on every push to `main`.
+The `dist/` directory contains the production output. `npm run build` generates the version for a domain root. `npm run build:pages` configures the `/arckhe-gestoria/` base path and includes the guide and cover. The `.github/workflows/pages.yml` workflow publishes this package to GitHub Pages on every push to `main`.
 
 ## Documents
 

@@ -4,7 +4,7 @@
 
 Método, plan de formación ARCKHÉ y laboratorio web de Gestión de IA. La unidad de trabajo es **un proceso empresarial con un resultado medible**.
 
-**[Abrir herramienta](https://linnoff88-dev.github.io/ · **[Guía de uso](https://linnoff88-dev.github.io/ · **[Plan del curso](https://linnoff88-dev.github.io/
+**[Abrir herramienta](https://linnoff88-dev.github.io/arckhe-gestoria/ · **[Guía de uso](https://linnoff88-dev.github.io/arckhe-gestoria/ · **[Plan del curso](https://linnoff88-dev.github.io/arckhe-gestoria/
 
 🎬 Video: https://www.youtube.com/watch?v=EtBGK2Hgz9E
 
@@ -24,7 +24,7 @@ npm run build
 npm run preview
 ```
 
-El directorio `dist/` es la salida de producción. `npm run build` genera la versión para la raíz de un dominio. `npm run build:pages` configura la base `/gestoria/` e incluye la guía y la portada. El workflow `.github/workflows/pages.yml` publica este paquete en GitHub Pages con cada push a `main`.
+El directorio `dist/` es la salida de producción. `npm run build` genera la versión para la raíz de un dominio. `npm run build:pages` configura la base `/arckhe-gestoria/` e incluye la guía y la portada. El workflow `.github/workflows/pages.yml` publica este paquete en GitHub Pages con cada push a `main`.
 
 ## Documentos
 

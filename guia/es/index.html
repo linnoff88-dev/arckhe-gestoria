@@ -3,24 +3,25 @@
 <!-- Guia Gestoria, baseado no template ARCKHÉ projetos-landing-guia. -->
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Gestoria — Gestión de procesos, personas y agentes de IA</title>
-<link href="https://linnoff88-dev.github.io/ rel="canonical"/>
-<meta content="https://linnoff88-dev.github.io/ property="og:image"/>
+<link href="https://linnoff88-dev.github.io/arckhe-gestoria/ rel="canonical"/>
+<meta content="https://linnoff88-dev.github.io/arckhe-gestoria/ property="og:image"/>
 <meta content="Laboratorio de gestión de IA: procesos, cargos digitales, autonomía, decisiones humanas, evaluaciones y mejora continua. MVP local con simulaciones identificadas." name="description"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -49,7 +50,7 @@
   nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
@@ -78,7 +79,7 @@
   pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
   pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px 1fr;gap:16px;margin-bottom:26px}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -101,8 +102,9 @@
   @media(max-width:540px){nav .wrap{height:auto;flex-wrap:wrap;gap:10px 12px;padding-top:10px;padding-bottom:10px}nav .links{flex-basis:100%;gap:12px;justify-content:flex-end}nav .brand{font-size:15px}.phase .tag{flex-basis:80px}}
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
-<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../en/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-gestoria/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-gestoria/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-gestoria/ hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="../en/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">ES</a></div>
 <nav><div class="wrap">
 <a class="brand" href="#top"><span class="emoji">🧭</span> Gestoria</a>
 <span class="sep">|</span>
@@ -118,7 +120,7 @@
 <a class="sec" href="#exemplos">Ejemplos</a>
 <a class="sec" href="#roadmap">Roadmap</a>
 <button aria-label="Cambiar tema" class="tgl" id="themeToggle" title="Cambiar tema">🌙</button>
-<a class="btn" href="https://github.com/linnoff88-dev/gestoria" rel="noopener" target="_blank">GitHub</a>
+<a class="btn" href="https://github.com/linnoff88-dev/arckhe-gestoria" rel="noopener" target="_blank">GitHub</a>
 </div>
 </div></nav>
 <header class="hero" id="top">
@@ -141,7 +143,7 @@
   <span class="chip">Video</span>
   <h2>Míralo en video</h2>
   <p class="sub">El proyecto explicado en pocos minutos.</p>
-  <div style="position:relative;padding-top:56.25%;border-radius:16px;overflow:hidden;border:1px solid var(--line,#272730)"><iframe src="https://www.youtube.com/embed/EtBGK2Hgz9E" title="Míralo en video" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen></iframe></div>
+  <div style="position:relative;padding-top:56.25%;border-radius:16px;overflow:hidden;border:1px solid var(--line,#26263a)"><iframe src="https://www.youtube.com/embed/EtBGK2Hgz9E" title="Míralo en video" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen></iframe></div>
 </div></section>
 
 <section id="oque"><div class="wrap">
@@ -163,17 +165,17 @@
 <section id="pre"><div class="wrap"><span class="chip">Requisitos previos</span><h2>Ábrela en el navegador o ejecútala en tu computadora.</h2><p class="sub">Para probar la versión publicada, basta con un navegador moderno. Para editar el código localmente, usa Git, Node.js 22.12+ o 24+ y npm.</p><div class="grid g2"><div class="card"><h3>Probar en línea</h3><p>Abre la herramienta. Los datos quedan en este navegador y en este origen; exporta una copia JSON para guardar tu trabajo.</p><p><a href="../">Abrir el laboratorio Gestoria</a></p></div><div class="card"><h3>Editar o ejecutar localmente</h3><pre>node --version
 npm --version
 git --version</pre></div></div></div></section>
-<section id="guia"><div class="wrap"><span class="chip">Guía de uso</span><h2>Del primer proceso a la mejora documentada.</h2><p class="sub">El ejemplo de calificación comercial es ficticio. Úsalo para conocer el flujo y luego registra tu propio recorte con datos anonimizados.</p><div class="step"><div class="b">1</div><div><h3>Abrir la versión publicada</h3><p>Usa el botón “Abrir herramienta”. Para ejecutar una copia local, ejecuta:</p><pre>git clone https://github.com/linnoff88-dev/gestoria.git
+<section id="guia"><div class="wrap"><span class="chip">Guía de uso</span><h2>Del primer proceso a la mejora documentada.</h2><p class="sub">El ejemplo de calificación comercial es ficticio. Úsalo para conocer el flujo y luego registra tu propio recorte con datos anonimizados.</p><div class="step"><div class="b">1</div><div><h3>Abrir la versión publicada</h3><p>Usa el botón “Abrir herramienta”. Para ejecutar una copia local, ejecuta:</p><pre>git clone https://github.com/linnoff88-dev/arckhe-gestoria.git
 cd gestoria
 npm install
 npm run dev</pre></div></div><div class="step"><div class="b">2</div><div><h3>Mapear el proceso</h3><p>En Procesos, crea una operación con objetivo, responsable, etapas, volumen, tiempo actual y meta. Empieza por un segmento, como preparar la calificación comercial.</p></div></div><div class="step"><div class="b">3</div><div><h3>Crear el puesto digital</h3><p>En Fuerza de trabajo, registra la misión, las entradas, el resultado, el responsable y lo que el agente puede y no puede hacer. Las herramientas, el modelo y las Skills son metadatos previstos para esta versión.</p></div></div><div class="step"><div class="b">4</div><div><h3>Simular y revisar</h3><p>En Vista general, elige un proceso y simula una rutina, datos contradictorios o una solicitud fuera de la política. En Decisiones humanas, aprueba o devuelve con una justificación.</p></div></div><div class="step"><div class="b">5</div><div><h3>Evaluar la versión</h3><p>Registra el resultado esperado, el resultado producido y la clasificación humana. Consulta la ficha del agente: la promoción didáctica exige 100 casos de la versión actual, alcanzar la meta, no tener errores críticos y resolver los pendientes.</p></div></div><div class="step"><div class="b">6</div><div><h3>Cerrar el ciclo de mejora</h3><p>En Mejora continua, registra el problema, la hipótesis y la prueba. Para validar y promover un experimento, agrega evidencias. El cambio del agente crea una nueva versión y requiere una nueva evaluación.</p></div></div><div class="step"><div class="b">7</div><div><h3>Guardar y recuperar el trabajo</h3><p>En Datos del laboratorio, exporta la copia JSON. Una importación reemplaza los registros actuales después de la confirmación. No hay cuenta ni sincronización entre dispositivos.</p></div></div></div></section>
-<section id="exemplos"><div class="wrap"><h2>La herramienta en funcionamiento.</h2><p class="sub">Captura real de la aplicación con los datos ficticios iniciales. Los indicadores se calculan a partir de los registros del laboratorio.</p><div class="ex"><figure><img alt="Vista general de Gestoria: indicadores calculados, proceso comercial y cola de decisiones humanas." loading="lazy" src="../assets/laboratorio.png"/><figcaption>Estado inicial del laboratorio; las personas, empresas y cifras son ejemplos ficticios.</figcaption></figure><div><h3>Cómo leer los indicadores</h3><p>Una aprobación humana aumenta los casos completados, pero no el trabajo autónomo. Los casos pendientes y devueltos aparecen por separado.</p><p>El costo incluye todos los intentos. Las evaluaciones cuentan solo para la versión actual del agente.</p><h3>El curso que acompaña el método</h3><p>La propuesta tiene diez módulos y un proyecto aplicado. El plan ya está disponible; las clases están en desarrollo.</p><a class="btn ghost" href="https://linnoff88-dev.github.io/ el plan del curso</a></div></div></div></section>
+<section id="exemplos"><div class="wrap"><h2>La herramienta en funcionamiento.</h2><p class="sub">Captura real de la aplicación con los datos ficticios iniciales. Los indicadores se calculan a partir de los registros del laboratorio.</p><div class="ex"><figure><img alt="Vista general de Gestoria: indicadores calculados, proceso comercial y cola de decisiones humanas." loading="lazy" src="../assets/laboratorio.png"/><figcaption>Estado inicial del laboratorio; las personas, empresas y cifras son ejemplos ficticios.</figcaption></figure><div><h3>Cómo leer los indicadores</h3><p>Una aprobación humana aumenta los casos completados, pero no el trabajo autónomo. Los casos pendientes y devueltos aparecen por separado.</p><p>El costo incluye todos los intentos. Las evaluaciones cuentan solo para la versión actual del agente.</p><h3>El curso que acompaña el método</h3><p>La propuesta tiene diez módulos y un proyecto aplicado. El plan ya está disponible; las clases están en desarrollo.</p><a class="btn ghost" href="https://linnoff88-dev.github.io/arckhe-gestoria/ el plan del curso</a></div></div></div></section>
 <section id="roadmap"><div class="wrap"><h2>De la simulación al piloto empresarial.</h2><p class="sub">La evolución se guía por evidencias. Lo disponible hoy es el laboratorio; las próximas fases necesitan sistemas y datos autorizados.</p><div class="phase"><div class="tag">Disponible</div><div class="d"><strong>Laboratorio de gestión</strong><span>Procesos, cargos, simulaciones, decisiones, evaluaciones, promoción didáctica, LOOP-R y exportación.</span></div></div><div class="phase"><div class="tag">Próxima fase</div><div class="d"><strong>Piloto integrado</strong><span>Autenticación, base de datos, un modelo y CRM en modo de lectura, preparando entregas para revisión humana.</span></div></div><div class="phase"><div class="tag">Evolución</div><div class="d"><strong>Operación controlada</strong><span>Políticas en el servidor, acciones restringidas, aprobaciones vinculadas al contenido, colas y reversión.</span></div></div><div class="phase"><div class="tag">Después</div><div class="d"><strong>Equipo y portafolio</strong><span>Supervisión multiagente y varios procesos cuando haya una ganancia comprobada frente a la solución simple.</span></div></div></div></section>
 <footer>
 <div class="wrap">
 <div class="pill">TypeScript</div><div class="pill">Vite</div><div class="pill">Almacenamiento local</div>
 <p style="margin-top:18px">Gestoria · MVP didáctico · sin ejecución real de IA ·
-      <a href="https://github.com/linnoff88-dev/gestoria">linnoff88-dev/gestoria</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-gestoria">linnoff88-dev/gestoria</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
 </div>
 </footer>
