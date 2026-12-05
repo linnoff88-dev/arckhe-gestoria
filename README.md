@@ -6,7 +6,7 @@
 
 Método, plano de formação ARCKHÉ AI e laboratório web de Gestão de IA. A unidade de trabalho é **um processo empresarial com resultado mensurável**.
 
-**[Abrir ferramenta](https://linnoff88-dev.github.io/arckhe-gestoria/)** · **[Guia de uso](https://linnoff88-dev.github.io/arckhe-gestoria/guia/)** · **[Plano do curso](https://linnoff88-dev.github.io/arckhe-gestoria/curso-gestao-ia/)**
+**[Abrir ferramenta](https://linnoff88-dev.github.io/arckhe-gestoria/)** · **[Guia de uso](https://linnoff88-dev.github.io/arckhe-gestoria/guia/)** · **[Plano do curso](https://linnoff88-dev.github.io/arckhe-gestoria/)**
 
 🎬 Vídeo: https://www.youtube.com/watch?v=EtBGK2Hgz9E
 
