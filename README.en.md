@@ -4,7 +4,7 @@
 
 ARCKHÉ method, training plan, and web lab for AI Management. The unit of work is **a business process with a measurable outcome**.
 
-**[Open tool](https://linnoff88-dev.github.io/arckhe-gestoria/ · **[User guide](https://linnoff88-dev.github.io/arckhe-gestoria/ · **[Course plan](https://linnoff88-dev.github.io/arckhe-gestoria/
+**[Open tool](https://linnoff88-dev.github.io/arckhe-gestoria/guia/ · **[User guide](https://linnoff88-dev.github.io/arckhe-gestoria/guia/ · **[Course plan](https://linnoff88-dev.github.io/arckhe-gestoria/guia/
 
 🎬 Video: https://www.youtube.com/watch?v=EtBGK2Hgz9E
 
