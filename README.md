@@ -81,3 +81,11 @@ src/main.ts         telas, formulários e persistência local
 src/style.css       interface responsiva
 tests/              testes de domínio e navegador
 ```
+
+## Na mesma família (N7)
+
+Outros projetos do núcleo **N7** — 7PA / Governança e gestão de IA:
+
+- [controle-al6](https://linnoff88-dev.github.io/arckhe-controle-al6/guia/)
+- [decisao-que-sobrevive](https://linnoff88-dev.github.io/arckhe-decisao-que-sobrevive/guia/)
+- [piloto-com-freio](https://linnoff88-dev.github.io/arckhe-piloto-com-freio/guia/)
